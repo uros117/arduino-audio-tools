@@ -359,7 +359,7 @@ class EncodedAudioStream : public ReformatBaseStream {
     setupReader();
     ReformatBaseStream::begin();
     enc_out.addNotifyAudioChange(*this);
-    return enc_out.begin(audioInfo());
+    return enc_out.begin(ReformatBaseStream::audioInfo());
   }
 
   void end() override {
